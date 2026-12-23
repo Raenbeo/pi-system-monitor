@@ -1,0 +1,20 @@
+{
+  "name": "pi-system-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CPU, RAM, GPU and VRAM usage below the Pi editor",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/system-monitor.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
