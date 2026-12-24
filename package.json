@@ -1,8 +1,8 @@
 {
   "name": "pi-system-monitor",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "CPU, RAM, GPU and VRAM usage below the Pi editor",
+  "description": "CPU and GPU usage and temperatures, RAM and VRAM usage below the Pi editor or in the footer",
   "type": "module",
   "license": "MIT",
   "keywords": [
